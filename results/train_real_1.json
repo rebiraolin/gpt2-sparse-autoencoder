@@ -1,0 +1,82 @@
+[
+  {
+    "kind": "real",
+    "penalty": 0.001,
+    "seed": 1,
+    "train": {
+      "explained": 0.8478891849517822,
+      "active": 198.77110290527344,
+      "never_on": 0
+    },
+    "validation": {
+      "explained": 0.8413894772529602,
+      "active": 200.58839416503906,
+      "never_on": 0
+    },
+    "test": {
+      "explained": 0.8418296575546265,
+      "active": 201.40179443359375,
+      "never_on": 0
+    }
+  },
+  {
+    "kind": "real",
+    "penalty": 0.002,
+    "seed": 1,
+    "train": {
+      "explained": 0.7728789448738098,
+      "active": 83.36742401123047,
+      "never_on": 0
+    },
+    "validation": {
+      "explained": 0.7639094591140747,
+      "active": 84.89140319824219,
+      "never_on": 0
+    },
+    "test": {
+      "explained": 0.7643171548843384,
+      "active": 85.19727325439453,
+      "never_on": 0
+    }
+  },
+  {
+    "kind": "real",
+    "penalty": 0.004,
+    "seed": 1,
+    "train": {
+      "explained": 0.6865535974502563,
+      "active": 46.06027603149414,
+      "never_on": 0
+    },
+    "validation": {
+      "explained": 0.6775234937667847,
+      "active": 47.96644973754883,
+      "never_on": 0
+    },
+    "test": {
+      "explained": 0.677943766117096,
+      "active": 48.08769989013672,
+      "never_on": 0
+    }
+  },
+  {
+    "kind": "real",
+    "penalty": 0.008,
+    "seed": 1,
+    "train": {
+      "explained": 0.5177538394927979,
+      "active": 25.62095069885254,
+      "never_on": 168
+    },
+    "validation": {
+      "explained": 0.5097395181655884,
+      "active": 27.40315055847168,
+      "never_on": 133
+    },
+    "test": {
+      "explained": 0.5105789303779602,
+      "active": 27.26347541809082,
+      "never_on": 122
+    }
+  }
+]
