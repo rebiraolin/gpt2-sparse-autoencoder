@@ -1,0 +1,19 @@
+{
+  "tokens": 2500,
+  "first_tokens": 25,
+  "average_size_first": 3025.159912109375,
+  "average_size_others": 87.07359313964844,
+  "variation_from_first_tokens": 0.9474247694015503,
+  "low": {
+    "explained_all_tokens": 0.985236644744873,
+    "explained_without_first": 0.6974252462387085,
+    "active": 531.3192138671875,
+    "features_spent_on_first_tokens": 464
+  },
+  "high": {
+    "explained_all_tokens": 0.9703985452651978,
+    "explained_without_first": 0.32410651445388794,
+    "active": 179.10240173339844,
+    "features_spent_on_first_tokens": 407
+  }
+}
