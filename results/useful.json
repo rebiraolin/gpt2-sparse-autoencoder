@@ -1,0 +1,30 @@
+{
+  "untouched_loss": 4.007129120737665,
+  "average_signal_loss": 8.400157754521548,
+  "rows": [
+    {
+      "penalty": 0.001,
+      "active": 203,
+      "sae": 0.9771403284470986,
+      "pca_best_per_token": 0.9885869424468695
+    },
+    {
+      "penalty": 0.002,
+      "active": 85,
+      "sae": 0.9440048825724405,
+      "pca_best_per_token": 0.9291168718225429
+    },
+    {
+      "penalty": 0.004,
+      "active": 49,
+      "sae": 0.8821069057854285,
+      "pca_best_per_token": 0.849647913828903
+    },
+    {
+      "penalty": 0.008,
+      "active": 27,
+      "sae": 0.7166355218468088,
+      "pca_best_per_token": 0.7289519625392106
+    }
+  ]
+}
